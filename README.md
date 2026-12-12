@@ -1,25 +1,31 @@
-# Found-RL: Foundation Model-Enhanced Reinforcement Learning for Autonomous Driving
+<div align="center">
 
-This repository contains the official implementation of our paper on foundation model-enhanced reinforcement learning for autonomous driving in CARLA.
+# Found-RL
 
-**Paper**: [Found-RL: foundation model-enhanced reinforcement learning for autonomous driving](https://arxiv.org/abs/2602.10458)  
-
-**Website**: [https://ys-qu.github.io/found-rl-website/](https://ys-qu.github.io/found-rl-website/)  
-
-**Code**: [GitHub Repository](https://github.com/ys-qu/found-rl)  
-
-**Dataset**: [🤗 HuggingFace Dataset](https://huggingface.co/datasets/ys-qu/found-rl_dataset)  
-
-**VLMs**: [🤗 HuggingFace VLMs](https://huggingface.co/ys-qu/found-rl_vlms)
-
-**Final RL checkpoints**: [🤗 HuggingFace Final RL checkpoints](https://huggingface.co/ys-qu/found-rl_checkpoints)
-
-## Authors
+### Foundation Model-Enhanced Reinforcement Learning for Autonomous Driving
 
 [Yansong Qu](https://scholar.google.com/citations?user=hIt7KnUAAAAJ&hl=en&oi=sra), [Zihao Sheng](https://scholar.google.com/citations?user=3T-SILsAAAAJ&hl=en), [Zilin Huang](https://scholar.google.com/citations?user=RgO7ppoAAAAJ&hl=en), [Jiancong Chen](https://scholar.google.com/citations?user=qa_mJTUAAAAJ&hl=en), [Yuhao Luo](https://scholar.google.com/citations?user=CNdSjWAAAAAJ&hl=en), [Tianyi Wang](https://scholar.google.com/citations?user=4l_kJY0AAAAJ&hl=en), [Yiheng Feng](https://scholar.google.com/citations?user=Ykk41g4AAAAJ&hl=en), [Samuel Labi](https://scholar.google.com/citations?user=hCXBQl8AAAAJ&hl=en), [Sikai Chen\*](https://scholar.google.com/citations?user=DPN2wc4AAAAJ&hl=en)
 
 *Purdue University, University of Wisconsin-Madison, University of Texas at Austin*  
 \*Indicates Corresponding Author
+
+<p>
+  <a href="https://doi.org/10.26599/COMMTR.2026.9640027"><img src="https://img.shields.io/badge/Paper-Commun.%20Transp.%20Res.%202026-b31b1b" alt="Paper (Communications in Transportation Research)"></a>
+  <a href="https://ys-qu.github.io/found-rl-website/"><img src="https://img.shields.io/badge/Project-page-1f6feb" alt="Website"></a>
+  <a href="https://github.com/ys-qu/found-rl"><img src="https://img.shields.io/badge/Code-GitHub-181717?logo=github&logoColor=white" alt="Code"></a>
+  <a href="https://huggingface.co/datasets/ys-qu/found-rl_dataset"><img src="https://img.shields.io/badge/Dataset-Hugging%20Face-ffd21e?logo=huggingface&logoColor=black" alt="Dataset on Hugging Face"></a>
+  <a href="https://huggingface.co/ys-qu/found-rl_vlms"><img src="https://img.shields.io/badge/VLMs-Hugging%20Face-ffd21e?logo=huggingface&logoColor=black" alt="VLMs on Hugging Face"></a>
+  <a href="https://huggingface.co/ys-qu/found-rl_checkpoints"><img src="https://img.shields.io/badge/Final%20RL%20checkpoints-Hugging%20Face-ffd21e?logo=huggingface&logoColor=black" alt="Final RL checkpoints on Hugging Face"></a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3.10-3776ab?logo=python&logoColor=white" alt="Python 3.10">
+  <img src="https://img.shields.io/badge/CARLA-0.9.15-0b4f8a" alt="CARLA 0.9.15">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue" alt="License: Apache 2.0"></a>
+</p>
+
+</div>
+
+This repository contains the official implementation of our paper on foundation model-enhanced reinforcement learning for autonomous driving in CARLA.
 
 ## Overview
 
@@ -31,7 +37,9 @@ This project integrates foundation models, especially vision-language models (VL
 
 ### Comparison with Other Paradigms
 
-![Comparison of supervision paradigms](assets/Idea.png)
+<p align="center">
+  <img src="assets/Idea.png" width="100%" alt="Comparison of supervision paradigms">
+</p>
 
 *Comparison of supervision paradigms for autonomous driving. (a) Normal RL is sample inefficient and "scattergun" (like self-study using a textbook), requiring extensive risky exploration. (b) Human-in-the-loop RL is informative but hard to scale due to human availability (like asking teachers questions—accurate but too demanding for teachers). (c) Foundation Model-enhanced RL offers a transformative third path: Foundation Models (specifically VLMs) function as a "Tireless Mentor" that are "Always Ready" to provide scalable feedback. VLMs can interpret complex driving scenes and generate meaningful supervision signals, potentially combining the data efficiency of imitation learning with the self-exploration of RL. However, integrating these computationally heavy models into multi-environment high-frequency RL pipelines remains a significant engineering hurdle due to inference latency and the lack of unified frameworks. Found-RL addresses this gap with an asynchronous batch inference framework that decouples heavy VLM reasoning from the real-time simulation loop, enabling real-time or near-real-time training with online supervision from VLMs.*
 
@@ -363,7 +371,9 @@ f = max(all_ckpts, key=lambda x: int(x.name.split('_')[1].split('.')[0]))
 
 ### Training Performance
 
-![Training Log](assets/Train%20Log.png)
+<p align="center">
+  <img src="assets/Train%20Log.png" width="100%" alt="Training Log">
+</p>
 
 *Training curves showing reward and route completion (in meters per step), demonstrating that with VLM feedback, RL learns faster and achieves better performance.*
 
