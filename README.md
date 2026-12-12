@@ -2,7 +2,7 @@
 
 # Found-RL
 
-### Foundation Model-Enhanced Reinforcement Learning for Autonomous Driving
+### Foundation Model-Enhanced Reinforcement Learning via Asynchronous VLM Feedback for Autonomous Driving
 
 [Yansong Qu](https://scholar.google.com/citations?user=hIt7KnUAAAAJ&hl=en&oi=sra), [Zihao Sheng](https://scholar.google.com/citations?user=3T-SILsAAAAJ&hl=en), [Zilin Huang](https://scholar.google.com/citations?user=RgO7ppoAAAAJ&hl=en), [Jiancong Chen](https://scholar.google.com/citations?user=qa_mJTUAAAAJ&hl=en), [Yuhao Luo](https://scholar.google.com/citations?user=CNdSjWAAAAAJ&hl=en), [Tianyi Wang](https://scholar.google.com/citations?user=4l_kJY0AAAAJ&hl=en), [Yiheng Feng](https://scholar.google.com/citations?user=Ykk41g4AAAAJ&hl=en), [Samuel Labi](https://scholar.google.com/citations?user=hCXBQl8AAAAJ&hl=en), [Sikai Chen\*](https://scholar.google.com/citations?user=DPN2wc4AAAAJ&hl=en)
 
@@ -416,14 +416,16 @@ found_rl/
 If you use this code in your research, please cite:
 
 ```bibtex
-@misc{qu2026foundrlfoundationmodelenhancedreinforcement,
-      title={Found-RL: foundation model-enhanced reinforcement learning for autonomous driving}, 
+@article{qu2026foundrlfoundationmodelenhancedreinforcement,
+      title={{Found-RL}: Foundation model-enhanced reinforcement learning via asynchronous {VLM} feedback for autonomous driving},
       author={Yansong Qu and Zihao Sheng and Zilin Huang and Jiancong Chen and Yuhao Luo and Tianyi Wang and Yiheng Feng and Samuel Labi and Sikai Chen},
+      journal={Communications in Transportation Research},
+      volume={6},
+      number={3},
+      pages={9640027},
       year={2026},
-      eprint={2602.10458},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
-      url={https://arxiv.org/abs/2602.10458}, 
+      doi={10.26599/COMMTR.2026.9640027},
+      url={https://doi.org/10.26599/COMMTR.2026.9640027},
 }
 ```
 
