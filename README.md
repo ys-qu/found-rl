@@ -417,7 +417,7 @@ If you use this code in your research, please cite:
 
 ```bibtex
 @article{qu2026foundrlfoundationmodelenhancedreinforcement,
-      title={{Found-RL}: Foundation model-enhanced reinforcement learning via asynchronous {VLM} feedback for autonomous driving},
+      title={Found-{RL}: Foundation model-enhanced reinforcement learning via asynchronous {VLM} feedback for autonomous driving},
       author={Yansong Qu and Zihao Sheng and Zilin Huang and Jiancong Chen and Yuhao Luo and Tianyi Wang and Yiheng Feng and Samuel Labi and Sikai Chen},
       journal={Communications in Transportation Research},
       volume={6},
